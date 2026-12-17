@@ -18,7 +18,7 @@
 ### Inicjatywy i biznes
 
 * **DREWDAR:** Opieka nad całą strukturą IT i bezpieczeństwem sieci firmowej (LAN, sprzęt, wsparcie techniczne L1/L2) oraz budowa nowej strony internetowej.
-* **KOVpowerlifting:** Rozwój marki łączącej trójbój siłowy z fizjoterapią — odpowiadam za tworzenie strony internetowej oraz elementów marketingowych i reklamowych. - **kovpowerlifting.pl**
+* **KOVpowerlifting:** Rozwój marki łączącej trójbój siłowy z fizjoterapią — odpowiadam za tworzenie strony internetowej oraz elementów marketingowych i reklamowych. - **https://kovpowerlifting.pl**
 
 ---
 
